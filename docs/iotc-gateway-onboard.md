@@ -36,23 +36,29 @@ To create a LoRaWAN gateway device for your organization, follow these steps:
 		_(Screen: LoRaWAN Certificates)_
     
 ## Available LoRaWAN Gateways
-- Advantech
-	- [WISE-6610](https://partners.amazonaws.com/devices/a3G8a00000E2okZEAR/Advantech%20WISE-6610) <img src="https://github.com/user-attachments/assets/29b606c8-731a-4482-b70e-1798e963d6ae" height="60"/>
-- Dragino
-	- [LPS8 Gateway](https://partners.amazonaws.com/devices/a3G0h00000AjwBrEAJ/LPS8%20LoRaWAN%20Gateway) <img src="https://c.na65.content.force.com/servlet/servlet.ImageServer?id=0150h000004xExrAAE&oid=00DE0000000c48tMAA" height="60"/>
- 	- [DLOS8 Outdoor Gateway](https://partners.amazonaws.com/devices/a3G0h00000AjwC1EAJ/DLOS8%20Outdoor%20LoRaWAN%20Gateway) <img src="https://c.na65.content.force.com/servlet/servlet.ImageServer?id=0150h000004xEyGAAU&oid=00DE0000000c48tMAA" height="60"/>
-	- [LG308 Pico Gateway](https://partners.amazonaws.com/devices/a3G0h00000AjwBwEAJ/LoRaWAN%20Indoor%20Gateway) <img src="https://c.na65.content.force.com/servlet/servlet.ImageServer?id=0150h000004xEy9AAE&oid=00DE0000000c48tMAA" height="60"/>
- 	- [LIG16 Indoor Gateway](https://partners.amazonaws.com/devices/a3G0h00000EU2PLEA1/LIG16) <img src="https://c.na65.content.force.com/servlet/servlet.ImageServer?id=0150h0000056D67AAE&oid=00DE0000000c48tMAA" height="60"/>
-- Ezurio
-	- [Sentrius RG1xx Indoor Gateway](https://partners.amazonaws.com/devices/a3G0h000007dhzqEAA/Sentrius%20RG1xx%20LoRaWAN%20Gateway) <img src="https://github.com/user-attachments/assets/ee4064b4-58f6-4dd5-904d-88885ca7d668" height="60"/>
-- Kerlink
-	- [Wirnet iFemtoCell-evolution](https://partners.amazonaws.com/devices/a3G0h000007dhxwEAA/Wirnet%20iFemtoCell-evolution) <img src="https://c.na65.content.force.com/servlet/servlet.ImageServer?id=0150h000005634kAAA&oid=00DE0000000c48tMAA" height="60"/>
-	- [Wirnet iFemtoCell](https://partners.amazonaws.com/devices/a3G0h000007dhy1EAA/Wirnet%20iFemtoCell) <img src="https://c.na65.content.force.com/servlet/servlet.ImageServer?id=0150h000005634zAAA&oid=00DE0000000c48tMAA" height="60"/>
-	- [Wirnet iStation Outdoor Gateway](https://partners.amazonaws.com/devices/a3G0h000007dhxwEAA/Wirnet%20iFemtoCell-evolution) <img src="https://c.na65.content.force.com/servlet/servlet.ImageServer?id=0150h000005635JAAQ&oid=00DE0000000c48tMAA" height="60"/> 
-- MultiTech
+
+Any LoRa Basics™ Station capable gateway can be onboarded with the steps above. The gateways below are
+AWS-qualified; where an Avnet-family distributor (Avnet, Newark, element14 / Farnell, EBV, Avnet Silica,
+Avnet Abacus) carries the line, buy links are included.
+
+- **MultiTech** — *buy from [Newark]( https://www.newark.com/b/multitech ) or through your [Avnet](https://www.avnet.com/) representative*
 	- [Conduit® AP Indoor Gateway](https://partners.amazonaws.com/devices/a3G0h000007di1wEAA/MultiTech%20Conduit%C2%AE%20AP) <img src="https://github.com/user-attachments/assets/336a017b-99ff-4790-b44f-f01960f71a19" height="60"/>
-	- [Conduit Conduit® LTE Cat-4 Gateway](https://partners.amazonaws.com/devices/a3G0h000007di1wEAA/MultiTech%20Conduit%C2%AE%20AP) <img src="https://c.na65.content.force.com/servlet/servlet.ImageServer?id=0150h00000563DXAAY&oid=00DE0000000c48tMAA" height="60"/>
-	- [Conduit® 300 Series Gateway](https://partners.amazonaws.com/devices/a3G0h000007di0tEAA/MultiTech%20Conduit%C2%AE%20300%20Gateway) <img src="https://c.na65.content.force.com/servlet/servlet.ImageServer?id=0150h00000563CoAAI&oid=00DE0000000c48tMAA" height="60"/>
+	- [Conduit® Programmable Gateway (MTCDT)](https://multitech.com/all-products/cellular/cellular-gateways/multitech-conduit/) <img src="https://multitech.com/wp-content/uploads/MT_Conduit_AEP_clear_hr1000px_8-2019-3.png" height="60"/>
+	- [Conduit® 300 Series Gateway](https://partners.amazonaws.com/devices/a3G0h000007di0tEAA/MultiTech%20Conduit%C2%AE%20300%20Gateway) — *Near-End-of-Life per MultiTech; prefer the Conduit AP or MTCDT for new designs*
+- **Ezurio** — *buy from [Newark (RG191, US915)](https://www.newark.com/laird-technologies/rg191/gateway-915mhz-wifi-blu-eth/dp/43AC0282) · [element14 APAC](https://au.element14.com/laird-technologies/rg191/gateway-915mhz-wifi-blu-eth/dp/2802549)*
+	- [Sentrius RG1xx Indoor Gateway](https://partners.amazonaws.com/devices/a3G0h000007dhzqEAA/Sentrius%20RG1xx%20LoRaWAN%20Gateway) <img src="https://github.com/user-attachments/assets/ee4064b4-58f6-4dd5-904d-88885ca7d668" height="60"/>
+- **Advantech** — *an Avnet-franchised line; order from the [Advantech eStore](https://buy.advantech.com/Industrial-LoRaWAN-Gateway-w-915Hz-WISE-6610-NB/WISE-6610-NB/model-WISE-6610-NB.htm) or your Avnet representative*
+	- [WISE-6610](https://partners.amazonaws.com/devices/a3G8a00000E2okZEAR/Advantech%20WISE-6610) <img src="https://github.com/user-attachments/assets/29b606c8-731a-4482-b70e-1798e963d6ae" height="60"/>
+- **Kerlink** — *distributed by [Avnet in Japan and Singapore](https://www.avnet.com/japan/manufacturers/m/kerlink/)*
+	- [Wirnet iFemtoCell-evolution](https://partners.amazonaws.com/devices/a3G0h000007dhxwEAA/Wirnet%20iFemtoCell-evolution)
+	- [Wirnet iFemtoCell](https://partners.amazonaws.com/devices/a3G0h000007dhy1EAA/Wirnet%20iFemtoCell)
+	- [Wirnet iStation Outdoor Gateway](https://www.kerlink.com/product/wirnet-istation/)
+- **Dragino** — *available directly from [Dragino](https://www.dragino.com/) and general resellers*
+	- [LPS8 Gateway](https://partners.amazonaws.com/devices/a3G0h00000AjwBrEAJ/LPS8%20LoRaWAN%20Gateway)
+	- [DLOS8 Outdoor Gateway](https://partners.amazonaws.com/devices/a3G0h00000AjwC1EAJ/DLOS8%20Outdoor%20LoRaWAN%20Gateway)
+	- [LG308 Pico Gateway](https://partners.amazonaws.com/devices/a3G0h00000AjwBwEAJ/LoRaWAN%20Indoor%20Gateway)
+	- [LIG16 Indoor Gateway](https://partners.amazonaws.com/devices/a3G0h00000EU2PLEA1/LIG16)
+
  - Discrete Gateway Reference Designs
 	- STMicroelectronics STM32MP157 LoRa Basicstation Gateway
  <details> <summary><img src="https://wiki.st.com/stm32mpu-ecosystem-v3/nsfr_img_auth.php/1/13/RAKModule_4a.png" height="60"/></summary>
